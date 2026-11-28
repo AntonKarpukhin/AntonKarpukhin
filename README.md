@@ -36,9 +36,9 @@ I lead frontend development and own the entire UI, from user flows and interface
 ### Backend
 
 - **Runtime & frameworks:** Node.js, NestJS, TypeScript.
-- **Data:** PostgreSQL, MongoDB, TypeORM.
+- **Data & caching:** PostgreSQL, MongoDB, TypeORM, Redis.
 - **APIs:** REST, OpenAPI / Swagger, JWT authentication.
-- **Next focus:** Go services and Redis-backed caching.
+- **Go:** building backend services with limited hands-on experience.
 
 ### DevOps
 
@@ -47,5 +47,6 @@ I lead frontend development and own the entire UI, from user flows and interface
 - **CI/CD:** GitLab CI/CD, automated checks and builds, container image publishing.
 - **Deployment:** Kubernetes, Helm, independent application releases, rollouts and rollbacks.
 - **Web delivery:** Nginx, reverse proxying, HTTPS, SPA routing, asset caching.
-- **Next focus:** Terraform, GitOps with Argo CD, and observability with OpenTelemetry, Prometheus, and Grafana.
+- **Infrastructure as code & GitOps:** Terraform, Argo CD.
+- **Observability:** OpenTelemetry, Prometheus, Grafana.
 
