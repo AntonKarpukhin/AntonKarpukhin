@@ -1,102 +1,51 @@
-<div id="header" align="center">
-  <img height="380" src="./mee.gif" href="https://github.com/AntonKarpukhin" alt="CoDiNg" width="80%"/><br> 
-</div>
+# Anton Karpukhin
 
-<div align="center">
-<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
-</div>  
-  
+**Senior Frontend Developer · Full-stack & DevOps**
 
-### <div align="center">I'm Anton, a Fullstack developer from Moscow, Russia.</div>  
-  
+I build web applications from interface design and frontend architecture to feature development and delivery. Based in Moscow, I work on internal services at Sberbank and lead frontend development for ServicePulse.
 
-- 🌱 I’m currently learning React, Typescript and Node.js.  
-  
+[Telegram](https://t.me/LembrarB) · [Email](mailto:a.karpukhin21@gmail.com)
 
-- 📞 How to reach me: [![Telegram Badge](https://img.shields.io/badge/-karpukhinanton-blue?style=flat&logo=Telegram&logoColor=white)](https://t.me/lembrarb) [![Gmail Badge](https://img.shields.io/badge/-Gmail-red?style=flat&logo=Gmail&logoColor=white)](mailto:a.karpukhin21@gmail.com)
-  
+## What I work on
 
-- 🚀 Always ready to collaborate for Dev Experiments  
-  
+### Sberbank
 
--  🌐 Visit my porfolio [website](https://antonkarpukhin.com/) for complete background and contact.  
-  
+Senior developer building frontend applications for internal services. My work includes microfrontend integration, reusable UI components, complex forms, state management, and API integration.
 
-<br/>  
+### ServicePulse
 
+A platform for pharmacy networks that brings together sales analytics, pharmacy and team management, and integrations with accounting systems.
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+I lead frontend development and own the entire UI, from user flows and interface design to application architecture and feature implementation.
 
+- Design and develop analytics dashboards, data tables, and management workflows.
+- Build a shared UI system and independently delivered microfrontends.
+- Implement responsive interfaces, Russian and English localization, forms, and API integration.
+- Work on frontend build pipelines, containerization, and deployment.
 
+## Stack
 
-### Frontend  
-<div align="center">  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://redux.js.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redux-original.svg" alt="Redux" height="50" /></a>  
-<a href="https://www.tailwindcss.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg" alt="Tailwind CSS" height="50" /></a>  
-<a href="https://mui.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mui.png" alt="Material UI" height="50" /></a>  
-<a href="http://getbem.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bem.svg" alt="BEM" height="50" /></a>  
-<a href="https://sass-lang.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/sass-original.svg" alt="Sass" height="50" /></a>  
-</div>
+### Frontend
 
-</td><td valign="top" width="33%">
+- **Core:** TypeScript, JavaScript, React, Next.js, Vite, React Router.
+- **State & forms:** Redux Toolkit, RTK Query, TanStack Query, React Hook Form, Zod.
+- **UI:** Tailwind CSS, shadcn/ui, Radix UI, styled-components, Recharts, i18next.
+- **Architecture:** microfrontends, Module Federation, single-spa, Feature-Sliced Design, Nx, pnpm workspaces.
+- **Quality:** Vitest, React Testing Library, Jest, Biome, ESLint.
 
+### Backend
 
+- **Runtime & frameworks:** Node.js, NestJS, TypeScript.
+- **Data:** PostgreSQL, MongoDB, TypeORM.
+- **APIs:** REST, OpenAPI / Swagger, JWT authentication.
+- **Next focus:** Go services and Redis-backed caching.
 
-### Backend  
-<div align="center">  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" alt="Express.js" height="50" /></a>  
-<a href="https://nestjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nestjs.svg" alt="NestJS" height="50" /></a>  
-<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" /></a>  
-</div>
+### DevOps
 
-</td><td valign="top" width="33%">
-
-
-
-### Other  
-<div align="center">  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://webpack.js.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/webpack-original.svg" alt="Webpack" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-<a href="https://gulpjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gulp-plain.svg" alt="gulp.js" height="50" /></a>  
-<a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" /></a>  
-<a href="https://www.jestjs.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jest.svg" alt="Jest" height="50" /></a>  
-</div>
-
-</td></tr></table>  
- 
-<br/>  
-
-## Github Stats  
-<table>
-  <tr>
-    <td>
-      <img align="left" src="https://github-readme-stats.vercel.app/api?username=AntonKarpukhin&show_icons=true&count_private=true&hide_border=true&theme=transparent&show_icons=true" alt="webDev's Github stats" />
-    </td>
-    <td>
-      <img height="195px" align="right" alt="webDev's Github Languages" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AntonKarpukhin&layout=compact&theme=vision-friendly-dark" />
-    </td>
-  </tr>
-</table>
-
-<br/>   
-
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=AntonKarpukhin&&style=flat-square" align="center" />
-</div>  
-
-<br/>  
+- **Systems & automation:** Linux, Bash, Git.
+- **Containers:** Docker, Docker Compose, BuildKit.
+- **CI/CD:** GitLab CI/CD, automated checks and builds, container image publishing.
+- **Deployment:** Kubernetes, Helm, independent application releases, rollouts and rollbacks.
+- **Web delivery:** Nginx, reverse proxying, HTTPS, SPA routing, asset caching.
+- **Next focus:** Terraform, GitOps with Argo CD, and observability with OpenTelemetry, Prometheus, and Grafana.
 
